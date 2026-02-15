@@ -1,0 +1,16 @@
+{
+  "name": "video-streaming-api",
+  "version": "1.0.0",
+  "description": "Video Streaming API - YouTube Clone",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "migrate": "npx prisma migrate dev",
+    "studio": "npx prisma studio"
+  },
+  "keywords": ["video-streaming", "youtube", "hls", "ffmpeg"],
+  "author": "",
+  "license": "MIT"
+}
